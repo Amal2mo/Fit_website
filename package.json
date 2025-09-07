@@ -1,0 +1,43 @@
+{
+  "name": "gradation-proj",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A Vue.js project for Gradation",
+  "author": "",
+  "scripts": {
+    "serve": "vue-cli-service serve",
+    "build": "vue-cli-service build",
+    "lint": "vue-cli-service lint",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "main": "src/main.js",
+  "dependencies": {
+    "@popperjs/core": "^2.11.8",
+    "axios": "^1.11.0",
+    "bootstrap": "^5.3.3",
+    "bootstrap-icons": "^1.11.3",
+    "bootstrap-vue-3": "^0.3.12",
+    "pinia": "^3.0.3",
+    "vue": "^3.4.21",
+    "vue-cli-service": "^5.0.8",
+    "vue-router": "^4.5.1",
+    "vuex": "^4.1.0"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.12.16",
+    "@babel/eslint-parser": "^7.12.16",
+    "@vue/cli-plugin-babel": "^5.0.8",
+    "@vue/cli-plugin-eslint": "^5.0.8",
+    "@vue/cli-service": "^5.0.8",
+    "eslint": "^8.57.0",
+    "eslint-config-prettier": "^8.3.0",
+    "eslint-plugin-prettier": "^4.0.0",
+    "eslint-plugin-vue": "^9.25.0",
+    "prettier": "^2.4.1",
+    "vue-loader": "^17.4.2",
+    "webpack": "^5.101.2",
+    "webpack-cli": "^6.0.1"
+  },
+  "keywords": [],
+  "license": "ISC"
+}
